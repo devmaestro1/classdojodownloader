@@ -25,3 +25,4 @@ Once the script has completed, you will have all your content in the "*(scriptdi
 ## Trouble-shooting:
 - If the "python" command does not work, you will need to install it first. Python is available for most platforms including Windows, MacOS and Linux
 - If you have issues when executing, make sure you can access the URL https://home.classdojo.com/api/storyFeed?includePrivate=true in your browser
+- If you are getting "unauthorized" errors, this likely means you haven't copied your session cookie value correctly. Make sure you select the value fully using CTRL-A and copying with CTRL-C.
