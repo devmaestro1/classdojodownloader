@@ -151,7 +151,8 @@ def split_iso_datetime(iso_str):
 def download_urls(urls, session_cookies):
     total = len(urls)
     for index, url in enumerate(urls, start=1):
-        name = get_name_from_url(url)
+        name = artdates[index - 1] + " - " + get_name_from_url(url)
+
         folder = os.path.join(DESTINATION, artdates[index - 1] + " - " + descs[index - 1])
         os.makedirs(folder, exist_ok=True)
         fullpathname = os.path.join(folder, name)
